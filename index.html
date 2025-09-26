@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Viagens - Landing Page</title>
+       <style>
+        /*margens e  fonte */
+        body {
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f8f8;
+            scroll-behavior: smooth; /* Para uma navegação suave entre as seções */
+        }
+
+        /*Navegação*/
+        header {
+            background-color: #1a1a1a;
+            position: sticky; /* Mantém o menu visível ao rolar */
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        nav {
+            padding: 1rem;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 0.75rem 1.5rem;
+            margin: 0 0.5rem;
+            font-size: 1.1rem;
+            font-weight: 600;
+            border-radius: 6px;
+            /*Efeitotransição*/
+            transition: background-color 0.4s ease, color 0.4s ease;
+        }
+
+        /* Efeitohover*/
+        nav a:hover {
+            background-color: #4a90e2; /* Azul vibrante no hover */
+            color: #ffffff;
+        }
+
+        /*banner*/
+        .banner {
+            background: url('https://img.freepik.com/vetores-premium/banner-de-viagens-viagem-a-europa_207954-449.jpg') no-repeat center center/cover;
+            height: 85vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            position: relative;
+        }
+
+        .banner-overlay {
+            background-color: rgba(0, 0, 0, 0.55);
+            padding: 2rem 4rem;
+            border-radius: 12px;
+            max-width: 90%;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .banner h1 {
+            font-size: 3.5rem;
+            margin-bottom: 0.5rem;
+            text-transform: uppercase;
+        }
+
+        .banner p {
+            font-size: 1.5rem;
+            font-weight: 300;
+        }
+        
+        @media (max-width: 768px) {
+            .banner h1 {
+                font-size: 2.5rem;
+            }
+            .banner p {
+                font-size: 1.2rem;
+            }
+            nav a {
+                display: block;
+                margin: 0.5rem 0;
+            }
+        }
+
+        .conteudo {
+            padding: 5rem 2rem;
+            max-width: 1000px;
+            margin: 0 auto;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .conteudo h2 {
+            font-size: 2.2rem;
+            color: #4a90e2;
+            margin-bottom: 1.5rem;
+            text-align: center;
+            border-bottom: 2px solid #4a90e2;
+            padding-bottom: 0.5rem;
+        }
+        
+        .conteudo p {
+            font-size: 1.1rem;
+            text-align: justify;
+        }
+
+        #encontre-nos {
+            background-color: #eaf3ff;
+        }
+
+        /*Rodapé*/
+        footer {
+            background-color: #1a1a1a;
+            color: #ccc;
+            text-align: center;
+            padding: 1.5rem;
+        }
+        
+        .back-to-top {
+            display: block;
+            color: #ccc;
+            text-decoration: none;
+            margin-top: 1rem;
+            font-size: 0.9rem;
+            transition: color 0.3s;
+        }
+
+        .back-to-top:hover {
+            color: #4a90e2;
+        }
+    </style>
+</head>
+<body>
+
+    <!-Cabeçalho->
+    <header>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#nossa-viagem">Nossa Viagem</a>
+            <a href="#encontre-nos">Encontre-nos</a>
+            <a href="#conselhos">Conselhos</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="banner">
+            <div class="banner-overlay">
+                <h1>Escapadas Incríveis Pelo Mundo</h1>
+                <p>Reserve a sua aventura hoje e crie memórias que durarão para sempre!</p>
+            </div>
+        </section>
+
+        <!-Seção nossa viagem->
+        <section id="nossa-viagem" class="conteudo">
+            <h2>Nossa Viagem (TripMe)</h2>
+            <p>A *Viagens Landing Page* é a sua porta de entrada para destinos de sonho. Da tranquilidade dos Alpes Suíços às praias exóticas do sudeste asiático, organizamos todos os detalhes para garantir que a sua experiência seja mágica e sem preocupações. Nosso foco é na curadoria de viagens que realmente se alinham aos seus desejos de exploração.</p>
+            <p>Temos pacotes personalizados para casais, famílias e viajantes solitários, sempre com o melhor custo-benefício e apoio local 24/7.</p>
+            <a href="#home" class="back-to-top">Voltar ao Topo</a>
+        </section>
+
+        <!-Seção encontre-nos ->
+        <section id="encontre-nos" class="conteudo">
+            <h2>Encontre-nos (MeetUs)</h2>
+            <p>Queremos conversar com você! Nossa equipa de consultores está disponível para desenhar o itinerário perfeito. Entre em contato através do nosso email ou telefone, ou agende uma reunião virtual.</p>
+            <p>Estamos sediados na Avenida dos Exploradores, 1234, Bairro Aventura. Venha tomar um café e começar a planejar o seu próximo grande salto.</p>
+            <a href="#home" class="back-to-top">Voltar ao Topo</a>
+        </section>
+
+        <!-Seção conselhos->
+        <section id="conselhos" class="conteudo">
+            <h2>Conselhos (Advice)</h2>
+            <p>Antes de embarcar, confira as nossas dicas essenciais! Desde a escolha do seguro de viagem ideal até a melhor maneira de converter moeda e evitar taxas. Acreditamos que um viajante bem informado é um viajante feliz.</p>
+            <p>Nossos conselhos abrangem documentação, saúde, cultura local e segurança, garantindo que você esteja totalmente preparado para qualquer situação.</p>
+            <a href="#home" class="back-to-top">Voltar ao Topo</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>Desenvolvido com carinho para o Projeto de Certificação 1 - Agência de Viagem | &copy; 2025</p>
+    </footer>
+
+</body>
+</html>
